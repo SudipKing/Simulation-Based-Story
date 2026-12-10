@@ -1,0 +1,215 @@
+#C Prologue: The Twenty-One and the Twenty-One
+
+#E "The bulb endures because it does not open."
+(Creed of the Rage of Clove, pressed into the first tablet of Brakkabad)
+
+I am Ossk of Gres, keeper of tablets to King Thatza of Dokhree, and I was born in the Year 219 in a city built on rubble, on ground the colour of a winter sky. I have pressed this chronicle into clay with the tip of my own horn, in the wedge-glyphs of Alliarch, because Alliarch is the only tongue that still has scribes. Kras-Thok, the old booming speech of the north, is spoken now only by grandmothers in Daarg and by soldiers when they are drunk. I have tried to set down what both tongues remembered while there are still mouths to remember it.
+
+The king asked me for a history. He did not ask me for a kind one. "Write it as it went," he said, "the folly with the glory. Write who died and how many. A people that forgets its dead will make the same dead again." So I have written it as it went, and where the tablets of the old kingdoms disagree with one another I have said so, and where no tablet survives I have said that too.
+
+This is the chronicle of the Rhino War, though it was never one war. It was twenty, or thirty, or one long war with pauses in it for breathing. It began, as all things in our world began, with forty-two rhinos and a wall.
+
+*
+
+Understand first the shape of the world, for the shape of the world is the reason for everything that followed.
+
+It is a land cut in two. The southern half is garlic country. The soil there is pale and sour, a desaturated yellowish green, the exact colour of old copper left out in the rain, and out of it grow bulbs of every size. Some fit in the palm of a calf. Some grow taller and wider than houses, layered in papery skin that hardens with age until it rings like stone when you strike it with a horn. The air smells of them. Southerners do not notice the smell until they leave, and then they cannot stop noticing its absence.
+
+The northern half is mushroom country. Its soil is darker, a muted olive green, soft underfoot and cold. On the floor of the north, colourful caps push up in their thousands, blue and orange and violet and green, and every one of them, if it is let alone long enough, becomes the same thing: a towering red cap with white spots on a thick trunk the colour of old bone. The northerners say that every child is born a different colour and every elder dies the same. They do not mean it unkindly.
+
+Between the two halves lies the ocean. But for a hundred and thirty years no rhino in the world touched it, because on both shores, north and south, a line of snow-peaked mountains runs the length of the coast, with low hills at their base. From the garlic plains you could see the white teeth of the southern range and, on a clear day, the white teeth of the northern range on the far side of the water, and between them a blue gleam you could never reach. The Alliarch word for the ocean in those years was *ghun-sa*, which means the shut water. The Kras-Thok word was longer and meant roughly *the thing the mountains are keeping for someone else.*
+
+And on the western edge of the world, where the two halves meet by land, there stood the Wall.
+
+No one built it. That is the first thing every calf learns and the last thing every elder still believes. It was simply there when the first rhinos opened their eyes: a rampart of stone and iron and a dozen other minerals fused together, higher than the tallest bulb and the tallest cap, running from the northern range to the southern and sealing the two halves from each other. Mountains do not fall. But the Wall was not a mountain. It was a wall, and every wall corrodes. The only question, which no one could answer, was when.
+
+*
+
+In the Year 0 there were forty-two of us.
+
+Twenty-one rhinos woke on the far eastern edge of the north, under the red caps, in the place that would become Daarg. Twenty-one woke on the far eastern edge of the south, among the bulbs, in the place that would become Brakkabad and was at first called only Rag. They woke as all rhinos wake, already grown into the bodies they would keep: thick in the shoulder, heavy in the head, born with hides as tough as fired clay and a strength that could shoulder a falling tree aside. They knew how to walk, and graze, and gather, and very little else. They did not know there was anyone on the other side of the water. For many years they did not know there was another side at all.
+
+Each herd would choose a ruler. Each ruler would give the herd a name, a faith, a way of living and a tongue. And on the eastern edge of the north and the eastern edge of the south, two young rhinos who had not yet been told they were the most important people in the world were already lifting their heads.
+
+The northern one was a bull called Korvath. The southern one was a cow called Kharoth.
+
+They would never meet. They would never see each other's faces, or hear each other's voices, or know for certain that the other had lived. Between them they would found the only two nations the world had ever known, and between them, without intending it, they would set in motion two hundred and fifty years of war.
+
+This is their chronicle, and the chronicle of everyone who came after.
+
+#B BOOK ONE|The Sealed World|Years 0 – 128
+
+#E "Everything either hardens or feeds the next."
+(Saying of the Doctrine of Rot and Iron, from Daarg)
+
+#C Chapter 1: High-Horn
+
+Korvath was fourteen years old when he woke under the caps of the north. He was not the largest of the Twenty-One, and he was not the oldest. What the northerners remembered about him, in the songs that survived, was that he was the loudest.
+
+Kras-Thok was already in him, I think, before there was a Kras-Thok. The tongue the northerners would come to speak was a deep and resonant thing, built in the chest and thrown across the wind-swept hills and the dense spore-groves without straining the voice, heavy with consonants and rhythmic grunts, fond of welding three ideas into one long word. The old songs say that the first word of it was Korvath's, bellowed across the clearing on the first morning, and that it meant something like *here, all of you, here.* Whether that is true no tablet can say. It is the kind of thing the north liked to believe about itself.
+
+For four years the northern herd lived as herds live, grazing and wandering among the stalks, sheltering under the caps when the wind came down off the northern range. Korvath grew. His hide darkened to the grey of wet iron. His horn grew long and straight, and he took to banding it with rings of cold mineral he found in the foothills and hammered smooth against a stone. White and crimson spores collected in the grooves of the rings, as they collected on everything in the north, and so even as a young bull he looked as if the mushroom country had crowned him.
+
+In the Year 4, when he was eighteen, the Twenty-One made him king. The songs differ on how. In one version the eldest cow simply turned to him at a gathering and said, "You are already shouting at us; you may as well be in charge." In another he wrestled a giant stalk to the ground in front of them all and stood on it. In the version they taught in Daarg itself, which I think is the true one, there was no ceremony at all. There was a hard winter, and Korvath was the one who found the hollow under the hills where the herd could survive it, and when the spring came everyone was already doing what he said.
+
+He called himself High-Horn. Later the north added *the Spore-Crowned*, for the rings and the dust on them. He called his village Daarg, and when the village became a nation he called the nation the Myco-Bastion of Kras-Vael, *the fortress that grows*. Its homes were raised in the lee of the colossal stalks, anchored against the cold foothills so that neither gale nor shaking earth could topple them. Its banner was deep green.
+
+*
+
+The way of the north was called the Doctrine of Rot and Iron, and it came from looking at mushrooms.
+
+Everything in the north either hardened or fed the next generation. That was the whole of it. A cap grew from a small bright thing into a red-and-white tower, hardened, and stood; and when it fell, it rotted, and from the rot came a hundred small bright things. A rhino was the same. A calf was soft. A grown bull or cow was hard. An elder, when they died, went back to the olive soil and fed the young. There was no shame in either half of the cycle. There was only shame in refusing it: in staying soft when you should harden, or in clinging to hardness when it was time to feed.
+
+So the young of Kras-Vael were raised to harden. They wrestled the giant stalks for sport and hauled fungal trunks as thick as timber. They oiled their hides against the damp and rubbed them with mineral dust from the foothills until the skin was prized like living plate. They learned to stand. Standing was the great northern virtue. A northern rhino who had been knocked down and got up was respected; a northern rhino who had never been knocked down was regarded with suspicion, as untested.
+
+And every warrior of the north, from the first generation, kept one eye on the west.
+
+That was Korvath's doing. He had walked to the edge of his land in the third or fourth year, before he was king, and seen the Wall. He had stood in front of it for a long time. He had put his horn against it and felt, through the rings, the faint grain of rust. And he had come back to the Twenty-One and told them what every northern calf would be told for the next hundred and sixty years: that stone and iron corrode on their own schedule, never a king's, and that one day, sooner or later, the Wall would open, and something might come through it, and Kras-Vael had better be standing when it did.
+
+He did not know what was on the other side. No one did. But the Kras-Thok word for the Wall, which Korvath is said to have coined, was *Grukhal-Vor*, and it bound three meanings into one: *wall*, and *rust*, and *waiting*.
+
+#C Chapter 2: The Pale Mantle
+
+In the south, Kharoth was handed a few rhinos and told to make something of them.
+
+That is how the southern tablets put it, and it is how she put it herself in the one inscription that is certainly hers, cut into the inner wall of the great bulb at Brakkabad in the last decade of her life: *I was eighteen. They gave me a few. I made them many.* Southerners are not given to ornament. The Alliarch tongue, low and rumbling, spoken from deep in the chest so that it is felt through the floor as much as heard, does not love long words the way Kras-Thok does. It loves short hard ones, pressed into clay.
+
+She was crowned in the Year 5. The south does not remember why it was her. It remembers only that it was never anyone else for a hundred and eleven years.
+
+The southern herd had woken among bulbs, and the bulbs became their whole idea of the world. A garlic bulb is layers within layers. Each clove is a whole plant in itself, wrapped in its own skin; the cloves are wrapped together in the skin of the bulb; and the outer skin, as the bulb grows old, hardens into a shell that nothing short of a full charge can crack. Kharoth looked at that and saw a kingdom.
+
+Every rhino of the south, under her law, was born into a clove: a clan-household, a family wrapped in its own skin. The cloves were wrapped together in the city. The cities were wrapped together in the realm. And the realm was wrapped in silence and patience and stored strength, like the hard outer shell of a bulb that has been in the ground a long time. Her people called this way of life the Rage of Clove. The name puzzled the north when they finally heard it, because there was nothing rageful about it on the surface. That was the point. The rage was inside, under all the layers, saved.
+
+The creed of the Rage of Clove is the one I set at the head of this chronicle: *The bulb endures because it does not open.* Every southern calf could recite it before it could plough.
+
+*
+
+The city she raised was the city I have lived in for most of my life, and I have never stopped being astonished by it.
+
+At the eastern edge of the south there grew a titan bulb older than memory. No one knew how old. It was already vast when the Twenty-One woke beside it, and it was dead, or nearly; its outer layers had calcified into something like stone, grey-yellow and ringing, and its cloves had dried and hardened in their places. Kharoth hollowed it. It took the herd years, working with their horns, and the songs say that she worked beside them and that her horn was worn down by a finger's width by the time it was done. They kept the outer skins as walls. They carved the great cloves into domed halls, each one a household, each one a clove in a living bulb. In the centre, where the shoot would have been, they set the Horned Throne.
+
+They called the place Rag at first, which in the oldest Alliarch simply meant *shelter*. Then, when it had become something more than shelter, they gave it a blunter, prouder name: Brakkabad, *the seat that does not crack*.
+
+The realm she named after its soil. The south is the colour of verdigris, the green that comes on old copper as it slowly corrodes, and she called her nation the Bilge Realm of Verdigris. Northerners, when they finally learned the name, thought it sounded ancient, patrician and slightly poisonous. Southerners thought it sounded like home. Both were right. It is a strange thing to name a kingdom after corrosion, and I have often wondered, pressing these tablets, whether Kharoth knew what she was saying. Verdigris is what happens to metal that has stood too long. It is beautiful, and it is the sign of something slowly being eaten.
+
+*
+
+She founded a royal clan out of her own household: Clan Vhorrun, *the deep-rooted*. Its sigil was a single clove inside a circle of nine rings, and the horns of its members, it was said, curved like a bulb's first shoot. Every ruler of Verdigris for a hundred and twenty-nine years would be Vhorrun.
+
+She gave her people their customs. They harvested with the horn-plough, a heavy frame dragged by the horn through the pale soil, turning up bulbs the way the north turned up stones. They fermented black garlic, slow and sweet and dark, for the tables of their rulers. They believed the tallest bulbs, the ones that rose higher than houses and never stopped, were the fallen horns of ancestral kings and queens, still growing toward the sun. A southern rhino passing a great bulb would lower its head to it. I have seen soldiers do it, even now, even under Dokhree's banner.
+
+And she gave them the Peeling.
+
+Every young rhino of Verdigris, at the threshold of adulthood, was brought to a house-sized bulb in the fields and told to break it. One charge. No second attempt. If the shell cracked, the calf was an adult and a full member of its clove; if not, it waited a year and tried again, and was not mocked, because the bulb endures, and so do we. I did my own Peeling in the fields east of Gres in the Year 233, and the shell cracked on the first charge with a sound like a door, and I have never felt so strong since.
+
+It is said that Kharoth did the first Peeling herself, at the age of eighteen, before there was a custom of it, simply because she wanted to know what was inside. It is said she found nothing inside but more layers, and laughed, and decided that this was the most important thing she had ever learned.
+
+She wore, as her mantle of office, a heavy cloak woven from harvested husks and bulb-fibre, pale as the soil and sharp with its smell. She wore it in summer and winter. It is why the south called her the Pale-Mantle Queen, and why, a hundred years after her death, when the south found it had a conqueror again, it would give that conqueror the same name.
+
+#C Chapter 3: Twin Faiths
+
+For the first thirty years, neither nation knew the other existed.
+
+I want to be clear about this, because later generations forgot it. When the war came, the songs of both sides spoke as if the north and south had always been enemies, as if Korvath and Kharoth had glared at each other across the water from their first morning. They had not. The mountains blocked the sea. The Wall blocked the land. For three decades each herd believed itself alone in the world, and built accordingly.
+
+What they built, in those three decades, was very similar. I find that the most interesting thing in all the early tablets.
+
+In the Year 28, Korvath founded a second settlement directly south of Daarg and called it Rookar. It was a short walk from the capital, under the same caps, and its first rhinos were young pairs from Daarg who needed room. Its name in Kras-Thok meant something like *the first step away*.
+
+In the Year 32, the north found a faith.
+
+*
+
+It was called Sull Veth, and the north never fully agreed on what it was. The priests of Daarg said it was the worship of the great rot under the soil, the patient decay that fed every new cap. The hill-folk of Rookar said it was the worship of the caps themselves, the red-and-white towers, which were older than any rhino and would outlast them all. Korvath, when asked, is said to have answered that it did not matter what you called it as long as you prayed, and that he had prayed, and that the forest had answered.
+
+That was the heart of Sull Veth. If the faithful prayed, and their faith held, they could invoke the Rite of Living Harvest, and the trees of the world would rise and fight for them. Roots would tear out of the olive soil. Trunks would bend and walk. Anything the faithful named as enemy, the forest would set upon. And beyond the Rite, Sull Veth's priests could lay a dark curse on an enemy, a sickness of the spirit that hung over a foe like spores over a cap.
+
+The north had no enemies, in the Year 32. Korvath does not seem to have minded. He said, according to the Daarg songs, that a faith which can raise a forest is a good faith to have before you need it.
+
+*
+
+In the Year 34, two years after Sull Veth and six years after Rookar, Kharoth founded a settlement directly north of Brakkabad and called it Gakhi.
+
+Gakhi sat on the slope that rises from the capital toward the southern range of the mountains, and from its upper terraces, on a clear morning, you could see the mountains and the blue gleam of the shut water beyond them. Its people were sharper than the folk of the capital. They were the first southerners who lived every day with a view of something they could not reach, and I think it did something to them. A hundred years later, it would be a king of Gakhi who first refused to accept that the mountains were the end of the world.
+
+In the Year 39, Kharoth found the faith of Allium.
+
+*
+
+Allium was a southern faith in every way. Where Sull Veth was loud and green and full of walking trees, Allium was quiet. Its priests did not raise forests. They whispered.
+
+The great rite of Allium was called the Rite of Dissent. When the faithful prayed and their prayers were answered, a sourness entered the hearts of their enemies. Not their soldiers: their subjects. The rite worked inside a kingdom like rot inside a bulb. Townsfolk began to quarrel with their lords. Lords began to quarrel with their kings. Cities that had flown one banner for generations would wake one morning flying another. Rebellion. Civil war. The enemy would come apart from within, and the faithful of Allium would not have struck a blow.
+
+It suited the Rage of Clove precisely. The bulb endures because it does not open; and an enemy bulb, under Allium, could be made to open itself.
+
+Kharoth, like Korvath, had no enemies. She had a rite whose only purpose was to break kingdoms, and there was not one other kingdom in the world that she knew of. The priests of Brakkabad say she kept the faith anyway, and prayed every morning, and that when her advisors asked her why, she said: "The bulb does not know what will dig it up. It grows its skin anyway."
+
+So by the Year 39 the world held two faiths. The north's could make an army out of a forest. The south's could make an army out of the enemy's own people. Neither had ever been used. Neither nation knew the other existed. And on the western edge of the world, the Wall went on very slowly rusting.
+
+#C Chapter 4: Roots Toward the West
+
+The next thirty years were the years of the westward roots.
+
+Both rulers had the same problem. Their capitals sat on the far eastern edge of their halves, the place where their herds had woken, and the whole of the land lay west of them, unclaimed. The young needed room. The caps and the bulbs grew thick in the west, and the hunting was good. And both rulers, I think, wanted to see the Wall for themselves.
+
+In the Year 43, Korvath founded Rhakine, pushing west across the northern mushroom floor. Rhakine was a fortress-town from the first. The north did not know what it was guarding against, but Korvath had taught them to expect something, and so Rhakine was built with its back to the east and its face to the west, its homes packed tight in the lee of the largest stalks, its young rhinos drilled in standing. It would be the north's great rear-guard for a hundred and thirty years. It would be the last northern city to fall.
+
+In the Year 54, Kharoth answered with Ghorbad, founded on her own western expansion across the garlic fields. Ghorbad was a farming town at first, wide and low, with the best soil in the south. It was there that the horn-plough was perfected and there that the black garlic was best. Its rhinos were known as the strongest in the realm, because they spent their lives dragging the heaviest ploughs, and when war came, a century later, Ghorbad's soldiers would be the ones the other southern kings feared most.
+
+In the Year 69, Korvath founded Rhug, west of Rookar. He was eighty-three years old. He travelled to see the site, which the songs say took him three days, and he stood under the caps at the place where Rhug would be and said it was good land, and he walked back to Daarg, and that was the last journey he made.
+
+#C Chapter 5: The Passing of the High-Horn
+
+In the Year 70, High-Horn King Korvath the Spore-Crowned died in Daarg, peacefully, at the age of eighty-four.
+
+He had been king for sixty-six years. He had taken a village of twenty-one rhinos in an unknown land and made it a nation of four cities, with a faith and a tongue and a law, and a watch kept on the western edge. He had never fought a war. He had never seen an enemy. He had spent his whole life preparing his people for a day he had only guessed at, and he died before it came, and the north honoured him for it in the only way the Doctrine of Rot and Iron allows: they laid him in the olive soil under the largest cap in Daarg, to feed the young.
+
+There is a story told in Daarg, which I cannot confirm, that on the night he died the cap above his grave dropped every one of its white spots at once, so that the ground beneath it was white as snow by morning. I have seen the cap. It is very old and very large, and it has no spots on it at all.
+
+*
+
+The crown went to his advisor and friend, Gill-Crown Vurmangh, who was fifty-six years old.
+
+Vurmangh was counted by the north as one of the original Twenty-One, the first herd that woke under the caps, and was taken by the new king into the royal clan, which from that day was called the Spore Crown. He was everything Korvath had not been. Korvath had bellowed; Vurmangh spoke so softly that his ministers had to lean in. Korvath had ruled by weight and judgment; Vurmangh ruled by asking questions until the answer was obvious to everyone and it seemed they had thought of it themselves. The north called him Gill-Crown, after the soft pleated undersides of the great caps, which are where the spores are made and which no one ever sees unless they lie down on the ground and look up. It was meant as a compliment. Later the north would also call him *the Crown*, plainly, as though there had never been any other, and seventy years after his accession the first ship of the north would carry that name across the sea.
+
+Vurmangh would reign for fifty-two years. Under him, Kras-Vael did what it had always done, only more of it. In the Year 86 he founded Rhaziet, which would become the great middle city of the north, a crossroads under the caps and later the seat of a rebel queen. In the Year 114 he founded Ruskmere, on the most western corner of the land, as close to the Wall as any rhino had ever lived. The rhinos of Ruskmere could hear the Wall, on still nights. It creaked. Iron makes a sound as it rusts, if you are close enough and patient enough; a ticking, like a beetle in wood. The children of Ruskmere grew up with that sound in their ears, and it made them the most watchful people in the north.
+
+*
+
+In the south, Kharoth outlived Korvath by forty-six years.
+
+She did not stop building. In the Year 80 she founded Gharrow, a fierce, crowded town of the southern interior that would one day give the world its most cunning king. In the Year 94 she founded Groumantle, far to the west and pressed directly against the foot of the southern mountains, a town of quarries and stone, cold in the shadow of the peaks. In the Year 113, when she was a hundred and twenty-six, she founded Gamarch, the last and smallest of her cities.
+
+The world had meant to end at the Year 100. I do not know how else to say this, and I have argued with myself about whether to set it down at all.
+
+The tablets of the oldest priests of both faiths agree on something that no one has been able to explain: that a hundred years had been set as the measure of the world. That at the end of a century someone, or something, would come to see whether the Wall had fallen. The priests of Allium called it the Look. The priests of Sull Veth called it the Opening of the Eye. Both believed that if the Wall still stood at the end of a hundred years, the world might simply stop.
+
+The Year 100 came. The Wall stood, with very few cracks. And the world did not stop. It went on. The priests of both faiths, separately and in their separate tongues, wrote nearly the same thing: *We were let continue, because the Wall had not yet fallen. Whoever watches wishes to see it fall.*
+
+I have no way of knowing whether there was ever anyone watching. But I know what came to the Wall twenty-nine years later, and I have never been able to dismiss the priests since.
+
+*
+
+In the Year 116, Pale-Mantle Queen Kharoth died at the age of one hundred and twenty-nine.
+
+She had been handed a few rhinos at eighteen. She left behind an empire of five hundred and ninety-three, with a hundred and seventy-six of them under arms, though she had never fought anyone and did not know whom they would fight. Seven cities: Brakkabad, Gakhi, Ghorbad, Gharrow, Groumantle, Gamarch, and the fields between. A faith, a tongue, a creed. A clan whose sigil was on every door. She had ruled for a hundred and eleven years, and in all that time, as far as the tablets record, she had never once opened the bulb.
+
+They did not bury her in the soil, as the north buries its dead. The south does not feed the young with its kings; it lets them grow. They laid her in a chamber cut into the heart of a titan bulb in the fields west of Brakkabad, sealed it, and left it to go on growing toward the sun. That bulb is the tallest in the south now. I have pressed my forehead against it. It is warm in the sun, and it rings faintly when the wind is right.
+
+In the same year, across the water and the mountains, Kras-Vael numbered five hundred and eighty-five, with a hundred and sixty-nine soldiers. The two nations that did not know of each other had grown to within eight rhinos of the same size. The north's tablets do not mention this, because the north did not know. But I have both sets of tablets in front of me as I write, and when I set the numbers side by side I feel a chill I cannot account for. As if the world had been balancing them.
+
+#C Chapter 6: Gold, Gills and the Sister
+
+The crown of Verdigris went to Kharoth's advisor, Golden-Clove Idra, who was a hundred and one years old.
+
+She was Vhorrun by adoption, as Vurmangh was Spore Crown by adoption; neither founding ruler seems to have trusted blood alone. Idra was called Golden-Clove for the colour of the black garlic she fermented, which turns, in the best years, a deep amber gold, and for which she was famous across the realm. She reigned twelve years and did very little that the tablets thought worth recording. I think that was deliberate. She was old, she was careful, and she had inherited a kingdom that worked; and the Rage of Clove does not reward those who open things.
+
+In the north, in the Year 122, Gill-Crown Vurmangh died after fifty-two years on the throne. His son, Orrun the Hallow, took the crown at seventy-two. It was the first time a northern throne had passed from parent to child, and the north marked it with a long night of drumming in Daarg.
+
+Orrun was called the Hallow because he was devout. He was the most faithful king Sull Veth ever had. He prayed at dawn and at dusk beneath the oldest caps; he walked the spore-groves at night alone; he was said to be able to hear the forest thinking. He would reign for twenty-eight years, and in all of them he never once invoked the Rite of Living Harvest, because there was never an enemy to invoke it against. When I read the Daarg tablets of his reign I feel that he was waiting for something, and that it disappointed him, a little, that it never came.
+
+In the Year 128, Golden-Clove Idra died, and the crown of Verdigris passed to her sister, Sharp-Breath Maveth, who was ninety-one.
+
+Maveth ruled six hundred and eighty-seven rhinos, with two hundred and thirty-seven soldiers. North of the mountains, Orrun the Hallow ruled six hundred and seventy, with two hundred and thirty-four. The scales of the world were still almost level.
+
+That was the last year anyone in the world could call peaceful.

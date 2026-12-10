@@ -51,6 +51,19 @@
       "words": 50206,
       "file": "covenant-of-aurenvale.html",
       "download": "The_Covenant_of_Aurenvale_and_the_Falling_Star.docx"
+        },
+    {
+      "id": "the-rhino-war",
+      "title": "The Rhino War",
+      "tagline": "Garlic in the south, mushrooms in the north, and a wall between them that no one built. Twenty-one rhinos on each side, a being in red and white, a merchant who cut the mountains, and two hundred and fifty-four years until one king of neither half held them all.",
+      "icon": "horn",
+      "simulation": "WorldBox: The Rhino War",
+      "years": "Year 0 – 254",
+      "factions": ["rhino", "rhino", "rhino"],
+      "seed": 254,
+      "words": 28750,
+      "file": "the-rhino-war.html",
+      "download": "The_Rhino_War.docx"
     }
   ]
 }

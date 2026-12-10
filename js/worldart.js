@@ -280,6 +280,20 @@
       '..w.w.w.w.',
       '..g.g.g.g.'
     ], { w: '#f4f0fa', p: '#a06ad8', y: '#f2c94c', e: PAL.eye, g: '#8a7fa0' }),
+    rhino: parse([
+      '............',
+      '............',
+      '.....kk.....',
+      '.h..gggggg..',
+      '.hhggggggggg',
+      'hhgggggggggg',
+      'ggegggggggGg',
+      'gggggggggggg',
+      '.ggggGgggggg',
+      '..gg.gg.ggg.',
+      '..gg.gg..gg.',
+      '..dd.dd..dd.'
+    ], { g: '#5e636b', G: '#454950', k: '#454950', h: '#f3ead2', e: '#f3ead2', d: '#2e3136' }),
     pumpkin: parse([
       '.....ss...',
       '.....s....',

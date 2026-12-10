@@ -12,6 +12,7 @@ and opens into a parchment reader with chapters, themes and remembered progress.
 | Crown | *The Saga of Angelica and the Sovereign Bridge* | WorldBox: Unicorns vs Humans | Year 0 – 318 |
 | Flame | *The Crucible of Three Factions* | WorldBox: Crucible of Three Factions | Year 7 – 300 |
 | Falling star | *The Covenant of Aurenvale and the Falling Star* | The Biosphere Realm (seed Gaia) | Year 0 – 200 |
+| Horn | *The Rhino War* | WorldBox: The Rhino War | Year 0 – 254 |
 
 ## Run it
 
@@ -57,8 +58,8 @@ Or write the entry by hand in `stories/library.json`:
 }
 ```
 
-Emblems: `bow sword crown shield tower tree skull flame anvil scroll dragon moon comet`.
-Peoples for cover art: `elf human dwarf orc croc cat skeleton pumpkin unicorn`.
+Emblems: `bow sword crown shield tower tree skull flame anvil scroll dragon moon comet horn`.
+Peoples for cover art: `elf human dwarf orc croc cat skeleton pumpkin unicorn rhino`.
 
 ### From the story markup
 
@@ -84,6 +85,12 @@ The Aurenvale chronicle is built from `stories/source/aurenvale/` (p7 is the lor
 
 ```bash
 node tools/build-stories.js covenant-of-aurenvale stories/source/aurenvale/p1.txt stories/source/aurenvale/p2.txt stories/source/aurenvale/p3.txt stories/source/aurenvale/p4.txt stories/source/aurenvale/p5.txt stories/source/aurenvale/p6.txt stories/source/aurenvale/p7.txt
+```
+
+The Rhino War is built from `stories/source/rhino-war/` (p8 is the lore codex):
+
+```bash
+node tools/build-stories.js the-rhino-war stories/source/rhino-war/p1.txt stories/source/rhino-war/p2.txt stories/source/rhino-war/p3.txt stories/source/rhino-war/p4.txt stories/source/rhino-war/p5.txt stories/source/rhino-war/p6.txt stories/source/rhino-war/p7.txt stories/source/rhino-war/p8.txt
 ```
 
 ## About the art
